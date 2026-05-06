@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang NisoFood - No.1 Traditional Frozen Food</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+        <i class="fas fa-ice-cream"></i>
+        <h1>NisoFood</h1>
+        <p>Warisan Rasa Nusantara</p>
+    </div>
+    <ul class="nav-links">
+        <li><a href="index.html">🏠 Beranda</a></li>
+        <li><a href="about.html">📖 Tentang</a></li>
+        <li><a href="produk.html">🍽️ Produk</a></li>
+        <li><a href="kontak.html">📞 Kontak</a></li>
+    </ul>
+    <div class="cart-icon" id="cartIcon">
+        <i class="fas fa-shopping-cart"></i> <span id="cartCount">0</span>
+    </div>
+</nav>
+
+<div class="container about-container">
+    <!-- Box Cerita No.1 - Nuansa Orange Merah + Es -->
+    <div class="story-box frozen-box">
+        <div class="ice-icon"><i class="fas fa-snowflake"></i> <i class="fas fa-ice-cream"></i> <i class="fas fa-snowflake"></i></div>
+        <h2>🏆 Mengapa NisoFood Menjadi <span class="highlight">No.1 Traditional Frozen Food</span>?</h2>
+        <p>Sejak 2018, NisoFood memulai perjalanan dari dapur kecil di Jawa Tengah dengan satu prinsip: <strong>cita rasa rumah tak boleh hilang meski dibekukan</strong>. Berkat inovasi pembekuan cepat (<em>flash freezing</em>) dan penggunaan bumbu alami tanpa MSG berlebih, kami berhasil mempertahankan tekstur, aroma, dan rasa autentik masakan Nusantara.</p>
+        <p>Kini, dengan lebih dari 50 varian produk dan distribusi ke 30 kota, NisoFood menjadi kepercayaan keluarga Indonesia. Komitmen menjaga rantai dingin dan standar halal membawa kami menjadi <strong>The No.1 Traditional Frozen Food</strong> pilihan chef, ibu rumah tangga, hingga pebisnis kuliner.</p>
+        <div class="temperature-badge"><i class="fas fa-thermometer-half"></i> Suhu Terjaga -18°C</div>
+    </div>
+
+    <!-- Visi & Misi dengan Box Dingin -->
+    <div class="visi-misi frozen-box">
+        <h3><i class="fas fa-star"></i> Visi</h3>
+        <p>Menjadi perusahaan yang berfokus memproduksi pangan olahan beku yang dikenal masyarakat dengan menjaga keamanan, kualitas, dan cita rasa produk.</p>
+        <h3><i class="fas fa-bullseye"></i> Misi</h3>
+        <ul>
+            <li><i class="fas fa-check-circle"></i> Menerapkan teknologi pengolahan yang sesuai standar keamanan pangan dan menerapkan CPPOB dalam tiap proses produksi.</li>
+            <li><i class="fas fa-check-circle"></i> Menggunakan bahan baku yang sesuai dengan standar dan berkualitas.</li>
+            <li><i class="fas fa-check-circle"></i> Memperluas akses distribusi melalui pemasaran digital dan kerjasama dengan komunitas lokal untuk menjangkau lebih banyak konsumen.</li>
+        </ul>
+    </div>
+</div>
+
+<!-- FOOTER SAMA -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4><i class="fas fa-ice-cream"></i> NisoFood</h4>
+            <p>No.1 Traditional Frozen Food</p>
+            <p>Warisan rasa yang dibekukan dengan cinta</p>
+        </div>
+        <div class="footer-section">
+            <h4>Kontak Kami</h4>
+            <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/6285718769301" target="_blank">0857-1876-9301</a></p>
+            <p><i class="fas fa-envelope"></i> nisofood@rajawali.com</p>
+        </div>
+        <div class="footer-section">
+            <h4>Ikuti Kami</h4>
+            <p><i class="fab fa-instagram"></i> @nisofood_id</p>
+            <p><i class="fab fa-facebook"></i> NisoFood Official</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 NisoFood - Rasa Nusantara Otentik | Selalu Dingin, Selalu Lezat</p>
+    </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header"><span><i class="fas fa-shopping-bag"></i> Keranjang</span><button id="closeCartBtn"><i class="fas fa-times"></i></button></div>
+    <div id="cartItemsList"></div>
+    <div class="cart-total" id="cartTotal"></div>
+    <button class="checkout-btn" id="checkoutBtn"><i class="fab fa-whatsapp"></i> Beli via WA</button>
+    <button class="close-cart">Tutup</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
