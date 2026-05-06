@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>NisoFood - No.1 Frozen Food Tradisional</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="logo">
+        <i class="fas fa-ice-cream"></i>
+        <h1>NisoFood</h1>
+        <p>Warisan Rasa Nusantara</p>
+    </div>
+    <ul class="nav-links">
+        <li><a href="index.html">🏠 Beranda</a></li>
+        <li><a href="about.html">📖 Tentang</a></li>
+        <li><a href="produk.html">🍽️ Produk</a></li>
+        <li><a href="kontak.html">📞 Kontak</a></li>
+    </ul>
+    <div class="cart-icon" id="cartIcon">
+        <i class="fas fa-shopping-cart"></i> <span id="cartCount">0</span>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-text">
+        <h2>Rasa Tradisional yang<br>Beku, Tetap Autentik</h2>
+        <p>Sajikan kehangatan masakan rumahan dalam hitungan menit.<br>Frozen food tradisional berkualitas, tanpa pengawet.</p>
+        <a href="produk.html" class="btn-primary">Lihat Katalog →</a>
+    </div>
+    <div class="hero-img">
+        <i class="fas fa-ice-cream" style="font-size: 120px; color: white; text-shadow: 2px 2px 10px rgba(0,0,0,0.3);"></i>
+    </div>
+</section>
+
+<!-- Keunggulan -->
+<section class="keunggulan">
+    <h3>✨ Keunggulan NisoFood</h3>
+    <div class="keunggulan-grid">
+        <div class="card"><i class="fas fa-temperature-low"></i><br><strong>Rantai Dingin Terjaga</strong><br><small>Suhu -18°C</small></div>
+        <div class="card"><i class="fas fa-leaf"></i><br><strong>Bumbu Alami</strong><br><small>Tanpa pengawet</small></div>
+        <div class="card"><i class="fas fa-clock"></i><br><strong>Siap Saji 10 Menit</strong><br><small>Praktis & cepat</small></div>
+        <div class="card"><i class="fas fa-check-circle"></i><br><strong>Halal & Higienis</strong><br><small>Bersertifikat</small></div>
+    </div>
+</section>
+
+<!-- Best Seller Preview -->
+<section class="best-seller">
+    <h3>🔥 Best Seller</h3>
+    <div class="product-preview" id="bestSellerPreview"></div>
+</section>
+
+<!-- Footer SAMA UNTUK SEMUA HALAMAN -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4><i class="fas fa-ice-cream"></i> NisoFood</h4>
+            <p>No.1 Traditional Frozen Food</p>
+            <p>Warisan rasa yang dibekukan dengan cinta</p>
+        </div>
+        <div class="footer-section">
+            <h4>Kontak Kami</h4>
+            <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/6285718769301" target="_blank">0857-1876-9301</a></p>
+            <p><i class="fas fa-envelope"></i> nisofood@rajawali.com</p>
+        </div>
+        <div class="footer-section">
+            <h4>Ikuti Kami</h4>
+            <p><i class="fab fa-instagram"></i> @nisofood_id</p>
+            <p><i class="fab fa-facebook"></i> NisoFood Official</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 NisoFood - Rasa Nusantara Otentik | Selalu Dingin, Selalu Lezat</p>
+    </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+        <span><i class="fas fa-shopping-bag"></i> Keranjang Belanja</span>
+        <button id="closeCartBtn"><i class="fas fa-times"></i></button>
+    </div>
+    <div id="cartItemsList" class="cart-items"></div>
+    <div class="cart-total" id="cartTotal">Total: Rp 0</div>
+    <button class="checkout-btn" id="checkoutBtn"><i class="fab fa-whatsapp"></i> Beli via WhatsApp</button>
+    <button class="close-cart" id="closeCartBottom">Tutup</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
